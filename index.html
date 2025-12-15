@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Roulette Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎡 Web Roulette</h1>
+
+<div id="game-container">
+
+    <canvas id="wheel" width="500" height="500"></canvas>
+
+    <div id="controls">
+        <div id="credits">Credits: 200</div>
+
+        <div id="chip-select">
+            <button data-chip="1">1</button>
+            <button data-chip="5">5</button>
+            <button data-chip="10">10</button>
+            <button data-chip="25">25</button>
+        </div>
+
+        <button id="spin-btn">SPIN</button>
+        <button id="clear-btn">CLEAR BETS</button>
+
+        <div id="result"></div>
+    </div>
+
+    <div id="betting-board"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
