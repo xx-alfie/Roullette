@@ -1,0 +1,67 @@
+body {
+    background: #064f1a;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+#game-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+#wheel {
+    background: #064f1a;
+}
+
+#controls {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#chip-select button {
+    background: gold;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+#spin-btn {
+    background: red;
+    color: white;
+    padding: 15px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+#clear-btn {
+    background: gray;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+}
+
+#betting-board {
+    width: 350px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+}
+
+.bet-cell {
+    background: black;
+    border: 2px solid white;
+    padding: 15px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.bet-cell.red { background: red; }
+.bet-cell.black { background: black; }
+.bet-cell.green { background: green; }
+.bet-cell.highlight { border-color: yellow; }
